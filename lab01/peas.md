@@ -4,7 +4,7 @@
 
 | Component | Description for Campus Info Bot |
 | :--- | :--- |
-| **Performance Measure** | Accurate answers grounded strictly in provided department facts; polite refusal and redirection when information is missing; no hallucinated office hours or locations; clear, concise responses under 3–4 sentences. |
+| **Performance Measure** | Accurate answers grounded strictly in provided department facts; polite refusal and redirection when information is missing; no hallucinated office hours or locations; clear, concise responses under 3-4 sentences. |
 | **Environment** | New students interacting via a command-line terminal, supported by a static local knowledge file (`facts.md`) containing department office locations, hours, and contacts. |
 | **Actuators** | Text output displayed in the terminal (cannot register courses, book appointments, send emails, or modify student records). |
 | **Sensors** | Typed text messages from the student in the terminal, conversation history in memory, and the contents loaded from `facts.md`. |

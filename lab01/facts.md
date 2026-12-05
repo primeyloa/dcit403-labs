@@ -7,3 +7,4 @@
 5. **Hardware & Networking Lab:** Room 004 (Basement). Lab Technician: Mr. Kofi Boateng. Open Monday to Saturday, 8:00 AM – 6:00 PM.
 6. **Course Registration & Add/Drop Support:** Handled in person at the Faculty Academic Office (Science Complex, Room 12) during the first two weeks of the semester.
 7. **COMPSSA Student Lounge & Help Desk:** Ground Floor, Room 108. Open Monday to Friday, 9:00 AM – 5:00 PM for student welfare and society dues.
+8. **Library**: The department ibrary is open on weekdays: 9AM - 5PM and 10AM - 4PM on Saturdays; the library is closed on Sunday.

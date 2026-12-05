@@ -11,7 +11,7 @@ resp = completion(
         {"role": "system", "content": "You are a helpful assistant."},
         {"role": "user", "content": "In one sentence, what is an intelligent agent?"},
     ],
-    temperature=0,
+    temperature=1,
 )
 print(resp.choices[0].message.content)
 print(resp.usage)
