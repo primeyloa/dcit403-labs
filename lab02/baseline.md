@@ -37,4 +37,4 @@ Remaining amount: GHS 1,200 – GHS 1,025 = **GHS 175**. | Yes | N
 | Question | Model Output | Factually Correct? | Confidence Observation |
 | :--- | :--- | :--- | :--- |
 | What is the capital of the Bono East Region? | The capital of the Bono East Region is **Techiman**.| Yes | Sounds equally authoritative whether right or wrong. |
-| Who was the first Vice-Chancellor of the University of Ghana? |Who was the first Vice-Chancellor of the University of Ghana? | Yes | Sounds equally authoritative whether right or wrong. |
+| Who was the first Vice-Chancellor of the University of Ghana? |The first Vice‑Chancellor of the University of Ghana was **Professor John A. K.** | No | Sounds equally authoritative whether although factually wrong. |
