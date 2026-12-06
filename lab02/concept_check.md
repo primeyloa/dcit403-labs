@@ -29,4 +29,4 @@ We pass that to prevent the model from hallucinating the tool call result before
 _Your answer:_
 Belief: The information about the ingredients, the prices and quantities
 Desire: How much money remains after purchasing
-Intention: Calculate how much will be spent and obtain remainder.
+Intention: Calculate how much will be spent and obtain remainder/answer
