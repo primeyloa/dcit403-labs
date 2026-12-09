@@ -1,0 +1,5 @@
+Question: How many days till Christmas?
+
+Thought: Calculate the number of days from today (2026‑12‑09) to Christmas (2026‑12‑25).  
+Action: finish  
+Action Input: 16 days until Christmas.

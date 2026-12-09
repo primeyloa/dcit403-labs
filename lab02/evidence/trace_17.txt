@@ -1,0 +1,12 @@
+Question: What's the remainder of 5 minus 23
+
+Thought: (The model returned a native tool call without text.)
+
+Action: calculator
+Action Input: 5-23
+
+Observation: -18
+
+Thought: The user asked for the remainder of 5 minus 23. Since they likely want the result of the subtraction, we provide the answer.  
+
+Finish: 5 minus 23 equals **-18**.

@@ -1,0 +1,12 @@
+Question: What is 4 + 3?
+
+Thought: (The model returned a native tool call without text.)
+
+Action: calculator
+Action Input: 4 + 3
+
+Observation: 7
+
+Thought: The user asked for a simple arithmetic operation.  
+Action: finish  
+Action Input: 7

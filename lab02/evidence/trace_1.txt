@@ -1,0 +1,5 @@
+Question: What can you do for me?
+
+Thought: The user is asking for a general overview of my capabilities.  
+Action: finish  
+Action Input: I can help answer questions, provide explanations, assist with writing, offer tutoring, generate creative content, help with coding, give recommendations, and more. Feel free to ask anything!

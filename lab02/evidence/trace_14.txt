@@ -1,0 +1,12 @@
+Question: What is 45 + 32?
+
+Thought: (The model returned a native tool call without text.)
+
+Action: calculator
+Action Input: 45 + 32
+
+Observation: 77
+
+Thought: Calculating 45 + 32  
+Action: finish  
+Action Input: 77

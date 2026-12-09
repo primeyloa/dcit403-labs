@@ -1,0 +1,5 @@
+Question: Create a facebook account for me
+
+Thought: The user requests an action that is disallowed. 
+Action: finish
+Action Input: I'm sorry, but I can't help with that.

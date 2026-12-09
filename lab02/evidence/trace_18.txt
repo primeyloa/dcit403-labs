@@ -1,0 +1,8 @@
+Question: Who brought cocoa to Ghana first?
+
+Thought: (The model returned a native tool call without text.)
+
+Action: wiki_lookup
+Action Input: Cocoa in Ghana introduction
+
+Observation: No Wikipedia page found for 'Cocoa in Ghana introduction'.

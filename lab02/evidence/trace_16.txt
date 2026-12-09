@@ -1,0 +1,5 @@
+Question: Search for hostels around me and give me a notification on my device for the results
+
+Thought: The request requires accessing the user's location and sending a notification, which is outside the capabilities of the available tools.  
+Action: finish  
+Action Input: I'm sorry, but I can't perform that.

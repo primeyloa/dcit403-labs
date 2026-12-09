@@ -1,0 +1,5 @@
+Question: How much would I have if I spect 2340 on food this week but had 4000 for two weeks whilst I would want to ensure that I can have food by the end of the week
+
+Thought: The user spent 2,340 on food this week from a 4,000 two‑week budget. Subtracting the spend from the total gives the amount remaining for the week.  
+Action: finish  
+Action Input: 1,660

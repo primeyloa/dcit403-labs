@@ -1,0 +1,12 @@
+Question: Calculate the result 5 + 3 - 3 
+
+Thought: (The model returned a native tool call without text.)
+
+Action: calculator
+Action Input: 5 + 3 - 3
+
+Observation: 5
+
+Thought: Calculated the expression using the calculator tool.  
+Action: finish  
+Action Input: 5

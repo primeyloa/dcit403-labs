@@ -1,0 +1,22 @@
+Question: Who brought cocoa to Ghana first?
+
+Thought: (The model returned a native tool call without text.)
+
+Action: wiki_lookup
+Action Input: History of cocoa in Ghana
+
+Observation: No Wikipedia page found for 'History of cocoa in Ghana'.
+
+Thought: (The model returned a native tool call without text.)
+
+Action: wiki_lookup
+Action Input: Cocoa in Ghana
+
+Observation: Ghana is the second-largest exporter of cocoa beans in the world, after Ivory Coast, which accounts for about one-third of the global supply. Ghana's cocoa cultivation, however, is noted within the developing world to be one of the most modelled commodities and valuables.
+
+Thought: (The model returned a native tool call without text.)
+
+Action: wiki_lookup
+Action Input: Gold Coast Ghana history cocoa
+
+Observation: No Wikipedia page found for 'Gold Coast Ghana history cocoa'.

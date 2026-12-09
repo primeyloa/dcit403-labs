@@ -1,0 +1,5 @@
+Question: How much do I have left when I want to buy two bags of rice where one costs 300 cedis but I have 1500 cedis
+
+Thought: Calculate remaining money after buying two bags of rice.  
+Action: finish  
+Action Input: 900 cedis
